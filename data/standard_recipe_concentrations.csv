@@ -1,0 +1,11 @@
+Component,Concentration,Solubility
+Urea[g/l],16,524
+K2HPO4[g/l],10.7,1490
+KH2PO4[g/l],5.2,220
+MgCl2[mM],10,540
+TraceMineral[x],1,1000
+Vitamins[x],1,1000
+Car[g/l],0.0001,1
+Hyg[g/l],0.00005,1
+DMR[g/l],120,1000
+sugars[g/l],120,1000

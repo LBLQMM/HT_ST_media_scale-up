@@ -1,0 +1,15 @@
+Variable,Min,Max
+Urea[g/l],2,16
+K2HPO4[g/l],10.7,10.7
+KH2PO4[g/l],5.2,5.2
+MgCl2[mM],2,50
+TraceMineral[x],1,1
+Vitamins[x],1,1
+Car[g/l],0.0001,0.0001
+Hyg[g/l],0.00005,0.00005
+DMR[g/l],30,120
+Xylose[g/l],10.5,64
+Glucose[g/l],19.5,96
+sugars[g/l],30,220
+3HP_biolector_pred[g/l],0,1000
+sugars_ambr[g/l],30,220
