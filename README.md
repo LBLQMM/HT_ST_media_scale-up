@@ -4,6 +4,8 @@ This repository contains the notebooks and data used for the manuscript *Multi-f
 
 > **Requirement:** running these notebooks requires an active installation of the Automated Recommendation Tool (ART). ART is not open source; see [art.lbl.gov](https://art.lbl.gov) to obtain it.
 
+Once you have access to ART follow the instructions to install it [here](https://github.com/JBEI/AutomatedRecommendationTool/blob/master/docs/Installing.md) 
+
 ## Directory Structure
 
 The notebooks expect `data/` and `notebooks/` to be sibling directories available at `/app/HT_ST_media_scale-up` inside the ART Jupyter environment. Place this repository inside the ART repository as a directory named `HT_ST_media_scale-up`.
