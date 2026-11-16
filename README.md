@@ -45,7 +45,7 @@ From the ART repository root, clone or copy this repository as `HT_ST_media_scal
 
 ```bash
 cd /path/to/AutomatedRecommendationTool
-git clone https://github.com/azournas/HT_ST_media_scale-up.git
+git clone https://github.com/LBLQMM/HT_ST_media_scale-up.git
 ```
 
 Start the ART Jupyter server:
