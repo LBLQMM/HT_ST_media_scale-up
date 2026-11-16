@@ -1,0 +1,8 @@
+# Jupyter autosave copies
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Manuscript drafts (not part of the code/data release)
+/Multi-fidelity modeling*.pdf
